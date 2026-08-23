@@ -11,9 +11,21 @@
          height="45"
          width="45" /> This is Hareesh Bhittam</h1>
 
+
 <!-- About me -->
-- Passionate software engineer 🚀 driven by coding 💻, innovation 💡, and solving complex challenges. Thrive on exploring emerging technologies (AI/ML 🤖, blockchain 🔗, cloud ☁️) to build scalable solutions 📈. Committed to lifelong learning 📚 and shaping the future of tech across industries.
+- 🎯 Product-focused Software Engineer (3.5+ yrs) — I care less about which layer I'm in and more about shipping things that work end-to-end. Currently building a real-time trading platform at Punch serving 5,000+ daily users.
+- 🛠️ Things I've built because I wanted them to exist:
+  - **haruDB** — lightweight in-memory database, written in Go
+  - **harukit-ui** — headless React component library, 60% smaller bundle than popular alternatives
+  - **jscriptor** — experimental JS type checker that catches mismatches before runtime
+- ⚡ Obsessed with making software fast — Core Web Vitals, bundle optimization, and reusable architecture that's cut deploy time 60% and feature delivery time 40% on real teams.
+- 🤖 Building with AI, not just adjacent to it — designed DevFlow at Punch, an AI-agent-orchestrated dev pipeline, and use Claude Code/Cursor/MCP daily.
+- 📫 Open to Senior Frontend / Full-Stack Engineer — remote or relocation. hareeshbhittam@gmail.com · [LinkedIn](https://www.linkedin.com/in/hareeshbhittam)
+
+<!-- About me -->
+<!-- - Passionate software engineer 🚀 driven by coding 💻, innovation 💡, and solving complex challenges. Thrive on exploring emerging technologies (AI/ML 🤖, blockchain 🔗, cloud ☁️) to build scalable solutions 📈. Committed to lifelong learning 📚 and shaping the future of tech across industries.
 - Let’s connect 🤝 to transform ideas into impactful, cutting-edge solutions—one line of code at a time. ✨
+--> 
 
 <!-- Wave -->
 <h1 align="center" style= "color: yellow" > </h1>
