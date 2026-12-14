@@ -13,7 +13,7 @@
 
 
 <!-- About me -->
-- 🎯 Product-focused Software Engineer (3.5+ yrs) — I care less about which layer I'm in and more about shipping things that work end-to-end. Currently building a real-time trading platform at Punch serving 5,000+ daily users.
+- 🎯 Product-focused Software Engineer (4+ yrs) — I care less about which layer I'm in and more about shipping things that work end-to-end. Currently building a real-time trading platform at Punch serving 5,000+ daily users.
 - 🛠️ Things I've built because I wanted them to exist:
   - **haruDB** — lightweight in-memory database, written in Go
   - **harukit-ui** — headless React component library, 60% smaller bundle than popular alternatives
